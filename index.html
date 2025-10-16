@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>fitness project by gym</title>
+  <title>Flexbox Navigation Bar</title>
+  <style>
+    /* Reset default browser padding/margins */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* Navigation bar container */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      /* Logo left, menu right */
+      align-items: center;
+      background-color: #5e3030;
+      padding: 5px 5px;
+      color: white;
+    }
+
+    /* Logo styling */
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    /* Menu styling */
+    .menu {
+      display: flex;
+      gap: 30px;
+      /* spacing between menu items */
+    }
+
+    .menu a {
+      color: white;
+      text-decoration: none;
+      font-size: 18px;
+      position: relative;
+      padding-bottom: 1px;
+    }
+
+    /* Underline on hover effect */
+    .menu a::after {
+      content: "";
+      position: absolute;
+      width: 0;
+      height: 2px;
+      background: white;
+      left: 0;
+      bottom: 0;
+      transition: 0.3s;
+    }
+
+    .menu a:hover::after {
+      width: 100%;
+    }
+
+    /* Responsive for small screens */
+    @media (max-width: 600px) {
+      .nav {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .menu {
+        flex-direction: column;
+        gap: 15px;
+        width: 100%;
+      }
+      
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <div class="logo">MyLogo</div>
+    <div class="menu">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Contact</a>
+    </div>
+  </nav>
+
+  <link rel="stylesheet" href="./src/comon/styles/navbar.css">
+
+  <body>
+    <!-- ins -->
+    <div class="fruit">
+      <a class="navpadding" href="./index.html">home</a>
+      <a class="navpadding" href="./src/pages/about/about.html">about</a>
+      <a class="navpadding" href="./src/pages/contact/contact.html">contact</a>
+    </div>
+    <h3 class="veg">fitness project is here</h3>
+    <h5>welcome</h5>
+    <h3> this is image</h3>
+    <img src="./assets/images/abc.jpg" alt="image of garden" width="189" height="200">
+    <p>
+    <h2>this is paragrapgh</h2>
+    <hr>
+    ma nimra hun and am doing cs one of the most important message
+    <hr>
+
+    <h2>this is orderd list </h2>
+    <ol>
+      <li>fruits </li>
+      <li>garden</li>
+    </ol>
+    <h2>this is unorderd list</h2>
+    <ul>
+      <li>ayesha</li>
+      <li>umar</li>
+    </ul>
+    </p>
+    <iframe src="https://geo.com/" frameborder="0" width="600"></iframe>
+    <form>
+      <input type="text" placeholder="enter your name">
+      <button type="submit">submit</button>
+
+    </form>
+    <table border="2">
+      <tr class="decor">
+        <th>name</th>
+        <th>email</th>
+        <th>age</th>
+      </tr>
+      <tr>
+        <td>John</td>
+        <td>15</td>
+        <td>A</td>
+      </tr>
+      <tr>
+        <td>Mary</td>
+        <td>16</td>
+        <td>B</td>
+      </tr>
+    </table>
+    <!-- grid -->
+
+    <!-- Existing Navigation Bar -->
+    <nav>
+      <div class="logo">MyLogo</div>
+      <div class="menu">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Menu</a>
+        <a href="#">Contact</a>
+      
+
+      <section class="menu-section">
+        <div class="menu-item">
+          <h3>Breakfast</h3>
+          <p>Start your day with our healthy breakfast options.</p>
+        </div>
+        <div class="menu-item">
+          <h3>Lunch</h3>
+          <p>Enjoy a variety of fresh and delicious lunch meals.</p>
+        </div>
+        <div class="menu-item">
+          <h3>Dinner</h3>
+          <p>Relax and end your day with our hearty dinner menu.</p>
+        </div>
+      </section>
+
+
+      <footer>
+        <p>Follow Us</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f">facebook</i></a>
+          <a href="#"><i class="fab fa-twitter">twitter</i></a>
+          <a href="#"><i class="fab fa-instagram">instagram</i></a>
+          <a href="#"><i class="fab fa-linkedin-in">linkedin-in</i></a>
+        </div>
+      </footer>
+      </div>
+    </nav>
+  </body>
+  </head>
